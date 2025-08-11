@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+  background: rgb(244,245,247);
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+.card-container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.user-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  border-radius: 15px;
+  width: 100%;
+  min-width: 280px;
+  max-width: 320px; 
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  flex: 1;
+}
+
+.avatar {
+  margin-top: 20px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+header {
+  padding: 20px 20px 0 20px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.user-fav {
+  margin: -12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  color: rgb(230, 228, 233);
+  font-size: 0.9em;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.profession {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.salary {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(145, 149, 152);
+  margin-bottom: 15px;
+}
+
+.main-info {
+  margin-top: 20px;
+}
+.name {
+  padding: 0 20px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.location {
+  padding: 0 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: rgb(145, 149, 152);
+  margin-bottom: 15px;
+}
+
+.about {
+  font-size: 12px;
+  font-weight: 400;
+  color: rgb(145, 149, 152);
+  padding: 0 20px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 10px 0;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.btn-area {
+  padding: 0 40px;
+  margin-bottom: 15px;
+  margin-top: auto;
+}
+.btn.viewCv {
+  border: 1.5px solid rgb(3, 155, 230);
+  background: white;
+  color: #007bff;
+}
+
+.btn.makeOffer {
+  border: none;
+  background: rgb(3, 155, 230);
+  color: white;
+}
+
+.status {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgb(190, 193, 202);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.half-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background-color: rgb(251, 251, 251);
+}
+
+.dot {
+  font-size: 8px;
+  color: rgb(141, 195, 84);
+  position: relative;
+  top: 1px;
+}
+.avatar.placeholder {
+  background: #eaeaea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: #aaa;
+}
+
+.user-fav.active {
+  color: rgb(255,192,7);
+}
